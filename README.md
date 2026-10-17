@@ -82,7 +82,7 @@
 
 ## 🚀 What I Do
 
-- 💻 Build **backend services, APIs and integrations**
+- 💻 Build ** scalable backend services, APIs and integrations**
 - ☕ Develop applications using **Java, Spring Boot, Node.js and GraphQL**
 - ☁️ Work with **cloud infrastructure, DevOps and automation**
 - ☸️ Work with **Kubernetes, Docker and cloud-native systems**
