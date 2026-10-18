@@ -5,7 +5,7 @@
 </h1>
 
 <h3 align="center">
-  Software Engineer | DevOps | Cloud | AI
+  Software Engineer | Backend | DevOps | Cloud | AI
 </h3>
 
 <p align="center">
