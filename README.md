@@ -1,4 +1,4 @@
-c[![MasterHead](https://cdn-images-1.medium.com/v2/resize:fill:1600:480/gravity:fp:0.5:0.4/1*e3jNfHQGTe7f7ptGpa74yA.png)](https://solo.to/rohit.codes)
+[![MasterHead](https://cdn-images-1.medium.com/v2/resize:fill:1600:480/gravity:fp:0.5:0.4/1*e3jNfHQGTe7f7ptGpa74yA.png)](https://solo.to/rohit.codes)
 
 <h1 align="center">
   Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Rohit Priyadarshi
